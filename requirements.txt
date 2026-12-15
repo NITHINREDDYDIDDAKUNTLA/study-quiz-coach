@@ -1,0 +1,8 @@
+streamlit
+faiss-cpu
+numpy
+pandas
+python-dotenv
+sentence-transformers
+groq
+PyMuPDF
